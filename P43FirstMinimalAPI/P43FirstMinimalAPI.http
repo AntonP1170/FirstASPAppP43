@@ -1,0 +1,6 @@
+@P43FirstMinimalAPI_HostAddress = http://localhost:5006
+
+GET {{P43FirstMinimalAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
